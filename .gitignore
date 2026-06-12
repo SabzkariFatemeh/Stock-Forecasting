@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files (raw data - too large for GitHub)
+data/*.csv
+!data/tsla_forecast.csv
+data/tsla_raw.csv
+
+# Images (optional - we keep them for GitHub)
+# images/*.png  
+
+# OS garbage
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
